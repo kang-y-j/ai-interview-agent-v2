@@ -4,6 +4,8 @@
 
 [라이브 데모](https://kfccckyj-ai-interview-agent.hf.space) · [로컬 실행](#로컬-실행) · [질문 생성 실험](#질문-생성-실험) · [이력서 검색 실험](#이력서-검색-실험)
 
+> **첫 접속 안내** · 라이브 데모는 일정 시간 이용이 없으면 절전 모드로 전환됩니다. 다시 접속하면 서버가 자동으로 시작되며, 첫 화면이 뜨기까지 시간이 걸릴 수 있습니다.
+
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
@@ -202,16 +204,9 @@ V4는 [당시 구현](https://github.com/kang-y-j/ai-interview-agent-v2/commit/5
 
 검색을 사용한 두 방식에서는 학력·기술과 자격증이 상위 청크 세 개 중 두 개를 차지했습니다. **이 이력서에서는 전체 입력만 매회 세 프로젝트를 모두 다뤘습니다.** 시간은 문서 임베딩을 포함한 검색과 API 응답을 합산했으며 전체 입력과 E5의 평균 차이는 회차별 변동보다 작았습니다.
 
-현재 서비스는 OpenAI Embeddings와 FAISS를 사용합니다. 초기 앱의 결과를 현재 서비스에 적용하기 전에 V3 지시문과 `gpt-5-mini`로 같은 비교를 반복할 계획입니다.
+현재 서비스는 OpenAI Embeddings와 FAISS를 사용합니다. 위 결과는 초기 앱에서 측정했으며, 현재 서비스의 V3 지시문과 `gpt-5-mini` 조합은 이 비교에 포함하지 않았습니다.
 
 [리랭킹 실험 기록](https://github.com/kang-y-j/ai-interview-agent-v2/blob/main/benchmarks/resume/reranking_notes.md) · [생성 질문 및 비용 분석](https://github.com/kang-y-j/ai-interview-agent-v2/blob/main/benchmarks/resume/interview_comparison.md)
-
-## 다음 단계
-
-- [ ] 이력서 길이와 프로젝트 수를 달리해 전체 입력, 고정 검색어, 프로젝트별 검색 비교
-- [ ] 동일한 V3 지시문에서 생성 모델별 질문 품질과 API 비용 비교
-- [ ] 서버 재시작 후에도 세션 만료 정책을 유지할 수 있는 외부 저장소 검토
-- [ ] 면접 결과 PDF 리포트와 음성 답변 입력 지원
 
 ---
 
