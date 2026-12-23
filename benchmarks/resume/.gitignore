@@ -1,0 +1,25 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Personal resumes, uploaded PDFs and resume-specific evaluation data
+/*.pdf
+/ground_truth.json
+/interview_results.json
+/baseline_e5_*.csv
+/rerank*_details.csv
+
+# Local drafts and generated tooling
+/README.benchmark-draft.md
+/.github/modernize/.runtime/
+
+# Python environments, caches and local model weights
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.onnx
+*.onnx_data
